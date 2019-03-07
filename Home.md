@@ -7,7 +7,7 @@ to support the next era of computing innovation and design.
 Implemented using ORCA RISC-V Soft Core, tested using Venus Simulator (http://www.kvakil.me/venus/) and ran on Logical Step Board (Altera/Intel MAX 10 FPGA)
 
 ## LAB 1: 
-_Objective: _Complete, assemble and download a simple assembly language
+_Objective:_ Complete, assemble and download a simple assembly language
 program. 
 *  Write some RISC-V assembly language instructions.
 *  Interface with memory mapped input/output (IO).
