@@ -4,7 +4,7 @@ RISC-V is a free and open source ISA enabling open standard collaboration [1]. D
 ecosystem and opportunity for experts to collectively work on the ISA’s future, RISC-V is expected
 to support the next era of computing innovation and design. 
 
-Implemented using ORCA RISC-V Soft Core, tested using Venus Simulator (http://www.kvakil.me/venus/)and ran on Logical Step Board (Altera/Intel MAX 10 FPGA)
+Implemented using ORCA RISC-V Soft Core, tested using Venus Simulator (http://www.kvakil.me/venus/) and ran on Logical Step Board (Altera/Intel MAX 10 FPGA)
 
 ## LAB 1: 
 _Objective: _Complete, assemble and download a simple assembly language
