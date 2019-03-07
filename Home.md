@@ -1,4 +1,4 @@
-**# ECE222 - Digital Computers**
+## **ECE222 - Digital Computers**
 
 RISC-V is a free and open source ISA enabling open standard collaboration [1]. Due to the RISC-V
 ecosystem and opportunity for experts to collectively work on the ISA’s future, RISC-V is expected
